@@ -1,0 +1,134 @@
+{
+  "id": "/",
+  "name": "ملاحظاتي",
+  "short_name": "ملاحظاتي",
+  "description": "ملاحظاتي - ملاحظات محلية مع تذكيرات ونغمات، تعمل بدون إنترنت",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "tabbed", "standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#180b11",
+  "theme_color": "#25121b",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["productivity", "utilities"],
+  "prefer_related_applications": false,
+  "related_applications": [],
+
+  "icons": [
+    {
+      "src": "icons/favicon-16.png",
+      "sizes": "16x16",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "screenshots/screenshot-narrow.png",
+      "sizes": "960x1500",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "الشاشة الرئيسية على الجوال — قائمة الملاحظات والتذكيرات"
+    },
+    {
+      "src": "screenshots/screenshot-wide.png",
+      "sizes": "1920x820",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "الشاشة الرئيسية على سطح المكتب — قائمة الملاحظات والتذكيرات"
+    }
+  ],
+
+  "shortcuts": [
+    {
+      "name": "ملاحظة جديدة",
+      "short_name": "جديدة",
+      "description": "إنشاء ملاحظة نصية جديدة مباشرة",
+      "url": "./index.html?action=new",
+      "icons": [
+        { "src": "icons/shortcut-new.png", "sizes": "96x96", "type": "image/png" }
+      ]
+    },
+    {
+      "name": "ملاحظة صوتية",
+      "short_name": "صوتية",
+      "description": "بدء تسجيل ملاحظة صوتية مباشرة",
+      "url": "./index.html?action=voice",
+      "icons": [
+        { "src": "icons/shortcut-voice.png", "sizes": "96x96", "type": "image/png" }
+      ]
+    }
+  ],
+
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+
+  "note_taking": {
+    "new_note_url": "./index.html?action=new"
+  },
+
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "shared_title",
+      "text": "shared_text",
+      "url": "shared_url"
+    }
+  },
+
+  "file_handlers": [
+    {
+      "action": "./index.html",
+      "accept": {
+        "text/plain": [".txt"],
+        "text/markdown": [".md"]
+      }
+    }
+  ],
+
+  "protocol_handlers": [
+    {
+      "protocol": "web+notedown",
+      "url": "./index.html?note=%s"
+    }
+  ]
+}
